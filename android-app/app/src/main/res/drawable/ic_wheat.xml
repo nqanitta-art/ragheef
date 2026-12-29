@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- الساق -->
+    <path
+        android:pathData="M24,14L24,44"
+        android:strokeWidth="2.6"
+        android:strokeColor="@color/wheat_dark"
+        android:strokeLineCap="round" />
+
+    <!-- الحبة العلوية -->
+    <path
+        android:fillColor="@color/wheat_dark"
+        android:pathData="M24,3C21.5,6 21.5,10 24,13C26.5,10 26.5,6 24,3Z" />
+
+    <!-- الحبات اليسرى -->
+    <path
+        android:fillColor="@color/wheat_dark"
+        android:pathData="M24,18C20,17 17,14 16.5,10C20.5,10.5 23.5,13.5 24,18Z" />
+    <path
+        android:fillColor="@color/wheat_dark"
+        android:pathData="M24,25C20,24 17,21 16.5,17C20.5,17.5 23.5,20.5 24,25Z" />
+    <path
+        android:fillColor="@color/wheat_dark"
+        android:pathData="M24,32C20,31 17,28 16.5,24C20.5,24.5 23.5,27.5 24,32Z" />
+
+    <!-- الحبات اليمنى -->
+    <path
+        android:fillColor="@color/wheat_dark"
+        android:pathData="M24,18C28,17 31,14 31.5,10C27.5,10.5 24.5,13.5 24,18Z" />
+    <path
+        android:fillColor="@color/wheat_dark"
+        android:pathData="M24,25C28,24 31,21 31.5,17C27.5,17.5 24.5,20.5 24,25Z" />
+    <path
+        android:fillColor="@color/wheat_dark"
+        android:pathData="M24,32C28,31 31,28 31.5,24C27.5,24.5 24.5,27.5 24,32Z" />
+
+    <!-- الورقتين السفليتين -->
+    <path
+        android:fillColor="@color/wheat_dark"
+        android:pathData="M24,39C21,39 18.5,37.5 17,35C20.5,35 23,36.5 24,39Z" />
+    <path
+        android:fillColor="@color/wheat_dark"
+        android:pathData="M24,39C27,39 29.5,37.5 31,35C27.5,35 25,36.5 24,39Z" />
+</vector>

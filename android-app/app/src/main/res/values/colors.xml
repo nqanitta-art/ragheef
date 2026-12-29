@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- اللون الأساسي (أخضر مزرق) -->
+    <color name="primary">#0F766E</color>
+    <color name="primary_dark">#115E59</color>
+    <color name="primary_light">#CCFBF1</color>
+    <color name="primary_soft">#F0FDFA</color>
+
+    <!-- اللون الثانوي (برتقالي) -->
+    <color name="secondary">#F97316</color>
+    <color name="secondary_dark">#EA580C</color>
+    <color name="secondary_light">#FFEDD5</color>
+    <!-- النص فوق البرتقالي يكون غامق -->
+    <color name="on_secondary">#1E293B</color>
+
+    <!-- الخلفيات والنصوص -->
+    <color name="background">#F8FAFC</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="border">#E2E8F0</color>
+    <color name="divider">#F1F5F9</color>
+
+    <!-- حالات -->
+    <color name="success">#16A34A</color>
+    <color name="success_light">#DCFCE7</color>
+    <color name="error">#DC2626</color>
+    <color name="error_light">#FEE2E2</color>
+
+    <!-- لون سنبلة القمح في الشعار -->
+    <color name="wheat_dark">#713F12</color>
+
+    <!-- أبيض شفاف -->
+    <color name="white_20">#33FFFFFF</color>
+    <color name="white_85">#D9FFFFFF</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
