@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Ragheef">
+
+        <!-- 1. شاشة البداية (أول شاشة تفتح) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2. اختيار الدور -->
+        <activity
+            android:name=".RoleActivity"
+            android:exported="false" />
+
+        <!-- 3. تسجيل حساب جديد -->
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 4. تسجيل الدخول -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- 5. رئيسية المواطن -->
+        <activity
+            android:name=".CitizenHomeActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".CitizenProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PointHomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PointProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BakeryHomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BakeryProfileActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CitizenBookingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PointSupplyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PointBookingsActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".PointPickupActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".BakeryOrdersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BakeryDeliveryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EditProfileActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <!-- الشاشة الافتراضية من القالب (غير مستخدمة حالياً) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+    </application>
+
+</manifest>

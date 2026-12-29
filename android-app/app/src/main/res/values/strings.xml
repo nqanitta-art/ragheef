@@ -1,0 +1,278 @@
+<resources>
+    <string name="app_name">رغيف</string>
+
+    <!-- عام -->
+    <string name="cd_logo">شعار رغيف</string>
+    <string name="msg_screen_coming_soon">هذه الشاشة قيد التجهيز</string>
+    <string name="err_required">هذا الحقل مطلوب</string>
+    <string name="err_invalid_phone">رقم الهاتف غير صحيح</string>
+    <string name="err_invalid_email">البريد الإلكتروني غير صحيح</string>
+    <string name="err_short_password">كلمة المرور يجب أن تكون 6 أحرف على الأقل</string>
+
+    <!-- شريط التنقل للزائر -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_register">حساب جديد</string>
+    <string name="nav_login">دخول</string>
+
+    <!-- 1. شاشة البداية -->
+    <string name="splash_tagline">أسرع طريق لرغيفك اليومي\nمن أقرب نقطة توزيع</string>
+
+    <!-- 2. اختيار الدور -->
+    <string name="role_title">كيف ستستخدم رغيف؟</string>
+    <string name="role_subtitle">اختر نوع حسابك للمتابعة</string>
+    <string name="role_citizen">مواطن</string>
+    <string name="role_citizen_desc">اعرف أقرب نقطة توزيع وتابع حصتك</string>
+    <string name="role_point">نقطة توزيع</string>
+    <string name="role_point_desc">استلم الخبز من المخبز ووزّعه</string>
+    <string name="role_bakery">مخبز</string>
+    <string name="role_bakery_desc">أدر الإنتاج وطلبات التوريد</string>
+    <string name="btn_continue_as">متابعة ك%1$s</string>
+
+    <!-- 3. تسجيل حساب جديد -->
+    <string name="register_title">حساب جديد</string>
+    <string name="register_subtitle">سجّل بياناتك للمتابعة</string>
+    <string name="label_full_name">الاسم الكامل</string>
+    <string name="label_phone">رقم الهاتف</string>
+    <string name="label_email">البريد الإلكتروني</string>
+    <string name="label_city">المدينة / الحي</string>
+    <string name="label_password">كلمة المرور</string>
+    <string name="hint_full_name">مثال: سارة عبد الرحمن</string>
+    <string name="hint_phone">05XX XXX XXX</string>
+    <string name="hint_email">name@example.com</string>
+    <string name="hint_city">مثال: غزة - الرمال</string>
+    <string name="hint_password">على الأقل 6 أحرف</string>
+    <string name="btn_create_citizen">إنشاء الحساب</string>
+    <string name="have_account">لديك حساب؟</string>
+    <string name="login_link">تسجيل الدخول</string>
+    <string name="msg_account_created">تم إنشاء الحساب بنجاح</string>
+
+    <!-- شاشة 3ب: تسجيل نقطة توزيع -->
+    <string name="register_subtitle_point">سجّل بيانات نقطة التوزيع لاستلام الخبز وتوزيعه</string>
+    <string name="label_point_name">اسم النقطة</string>
+    <string name="hint_point_name">مثال: نقطة توزيع الرمال</string>
+    <string name="label_manager_name">اسم المسؤول</string>
+    <string name="hint_manager_name">مثال: أحمد خليل</string>
+    <string name="label_address">العنوان</string>
+    <string name="hint_address">مثال: غزة - شارع عمر المختار</string>
+    <string name="btn_create_point">إنشاء حساب النقطة</string>
+    <string name="msg_point_created">تم إنشاء حساب النقطة بنجاح</string>
+
+    <!-- شاشة 3ج: تسجيل مخبز -->
+    <string name="register_subtitle_bakery">سجّل بيانات المخبز لإدارة الإنتاج وطلبات التوريد</string>
+    <string name="label_bakery_name">اسم المخبز</string>
+    <string name="hint_bakery_name">مثال: مخبز الأمل</string>
+    <string name="label_owner_name">اسم المالك</string>
+    <string name="hint_owner_name">مثال: محمود ياسين</string>
+    <string name="hint_bakery_address">مثال: غزة - شارع الجلاء</string>
+    <string name="btn_create_bakery">إنشاء حساب المخبز</string>
+    <string name="msg_bakery_created">تم إنشاء حساب المخبز بنجاح</string>
+
+    <!-- شاشة 4: تسجيل الدخول -->
+    <string name="login_title">أهلاً بعودتك</string>
+    <string name="login_subtitle">سجّل الدخول لمتابعة حسابك في رغيف</string>
+    <string name="label_identifier">رقم الهاتف أو البريد الإلكتروني</string>
+    <string name="hint_identifier">أدخل رقم هاتفك أو بريدك</string>
+    <string name="btn_login">دخول</string>
+    <string name="no_account">ليس لديك حساب؟</string>
+    <string name="create_account_link">أنشئ حساباً</string>
+    <string name="err_invalid_identifier">أدخل رقم هاتف أو بريداً إلكترونياً صحيحاً</string>
+    <string name="msg_login_success">تم تسجيل الدخول بنجاح</string>
+
+    <!-- شاشة 5: رئيسية المواطن -->
+    <string name="nav_bookings">حجوزاتي</string>
+    <string name="nav_profile">حسابي</string>
+    <string name="home_greeting">أهلاً، %1$s</string>
+    <string name="booking_label">رقم حجزك اليوم</string>
+    <string name="booking_status_confirmed">مؤكد</string>
+    <string name="booking_pickup">استلم من %1$s</string>
+    <string name="hint_search_point">ابحث عن نقطة توزيع</string>
+    <string name="section_points">نقاط التوزيع</string>
+    <string name="btn_book">احجز</string>
+    <string name="btn_booked">محجوز</string>
+    <string name="status_stopped">الحجز متوقف</string>
+    <string name="point_remaining">المتبقي %1$d من %2$d رغيف</string>
+    <string name="point_sold_out">نفدت الكمية</string>
+    <string name="msg_no_points_found">لا توجد نقاط مطابقة لبحثك</string>
+    <string name="dialog_book_title">تأكيد الحجز</string>
+    <string name="dialog_book_message">هل تريد نقل حجز حصتك اليوم إلى %1$s؟</string>
+    <string name="btn_confirm">تأكيد</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="msg_booked">تم حجز حصتك من %1$s</string>
+    <string name="msg_booking_stopped">الحجز متوقف في هذه النقطة حالياً</string>
+    <string name="cd_search">بحث</string>
+
+    <!-- شاشة 7أ: الملف الشخصي -->
+    <string name="cd_avatar">الصورة الشخصية</string>
+    <string name="profile_label_phone">رقم الجوال</string>
+    <string name="profile_label_city">المدينة</string>
+    <string name="section_permissions">صلاحيات حسابك</string>
+    <string name="perm_citizen_book">حجز الخبز من نقاط التوزيع</string>
+    <string name="perm_citizen_track">متابعة حالة الاستلام</string>
+    <string name="profile_label_manager">المسؤول</string>
+    <string name="perm_point_capacity">تحديد سقف الحجوزات</string>
+    <string name="perm_point_supply">طلب التوريد من المخابز</string>
+    <string name="perm_point_pickup">تأكيد الاستلام برقم الحجز</string>
+    <string name="btn_edit_profile">تعديل البيانات</string>
+    <string name="btn_logout">تسجيل الخروج</string>
+    <string name="dialog_logout_title">تسجيل الخروج</string>
+    <string name="dialog_logout_message">هل تريد تسجيل الخروج من حسابك؟</string>
+    <string name="msg_logged_out">تم تسجيل الخروج</string>
+
+    <!-- شاشة 6أ: رئيسية نقطة التوزيع -->
+    <string name="nav_supply">التوريد</string>
+    <string name="nav_point_bookings">الحجوزات</string>
+    <string name="nav_pickup">الاستلام</string>
+    <string name="stat_received">وصلت من المخبز</string>
+    <string name="stat_reserved">محجوز</string>
+    <string name="stat_available">متاح</string>
+    <string name="capacity_title">سقف الحجوزات اليوم</string>
+    <string name="capacity_value">%1$d من %2$d رغيف</string>
+    <string name="capacity_hint">يتوقف الحجز تلقائياً عند الوصول للسقف</string>
+    <string name="btn_confirm_pickup">تأكيد استلام</string>
+    <string name="btn_request_supply">طلب توريد</string>
+    <string name="section_last_supply">آخر طلب توريد</string>
+    <string name="section_recent_bookings">أحدث الحجوزات</string>
+    <string name="supply_meta">%1$d رغيف • %2$s</string>
+    <string name="status_pending_approval">بانتظار الموافقة</string>
+    <string name="status_picked_up">تم الاستلام</string>
+    <!-- \u200F بعد الرقم اللاتيني عشان ما ينقلب ترتيب العدد -->
+    <string name="booking_meta">%1$s\u200F • %2$s</string>
+    <string name="dialog_pickup_title">تأكيد استلام</string>
+    <string name="dialog_pickup_message">أدخل رقم حجز المواطن</string>
+    <string name="label_booking_code">رقم الحجز</string>
+    <string name="hint_booking_code">RG-0000</string>
+    <string name="dialog_supply_title">طلب توريد</string>
+    <string name="dialog_supply_message">من %1$s</string>
+    <string name="label_supply_qty">الكمية (رغيف)</string>
+    <string name="hint_supply_qty">مثال: 400</string>
+    <string name="btn_send">إرسال</string>
+    <string name="err_booking_code_format">الرقم لازم يكون بالشكل RG-1234</string>
+    <string name="err_booking_not_found">لا يوجد حجز بهذا الرقم في نقطتك</string>
+    <string name="err_booking_already_picked">هذا الحجز تم استلامه مسبقاً</string>
+    <string name="err_supply_qty">أدخل كمية بين 1 و 2000</string>
+    <string name="msg_pickup_done">تم تأكيد استلام %1$s</string>
+    <string name="msg_supply_sent">تم إرسال طلب التوريد</string>
+
+    <!-- شاشة 6ب: رئيسية المخبز -->
+    <string name="nav_orders">الطلبات</string>
+    <string name="nav_delivery">التسليم</string>
+    <string name="bakery_available_label">المتاح للتوريد اليوم</string>
+    <string name="bakery_scheduled_note">مخصّص لجدول التسليم: %1$s</string>
+    <string name="btn_update_qty">تحديث الكمية</string>
+    <string name="section_new_requests">طلبات توريد جديدة</string>
+    <string name="new_requests_badge">%1$d جديد</string>
+    <string name="section_delivery_schedule">جدول التسليم</string>
+    <string name="msg_no_new_requests">لا توجد طلبات جديدة</string>
+    <string name="request_delivery_time">التسليم المطلوب: %1$s</string>
+    <string name="btn_approve">موافقة</string>
+    <string name="btn_edit">تعديل</string>
+    <string name="btn_reject">رفض</string>
+    <string name="dialog_update_qty_title">تحديث الكمية</string>
+    <string name="dialog_update_qty_message">كم رغيف متاح للتوريد اليوم؟</string>
+    <string name="label_available_qty">الكمية المتاحة (رغيف)</string>
+    <string name="hint_available_qty">مثال: 600</string>
+    <string name="err_available_qty">أدخل كمية بين 0 و 5000</string>
+    <string name="dialog_edit_request_title">تعديل الطلب</string>
+    <string name="dialog_edit_request_message">الكمية لـ %1$s</string>
+    <string name="btn_save">حفظ</string>
+    <string name="dialog_reject_title">رفض الطلب</string>
+    <string name="dialog_reject_message">هل تريد رفض طلب %1$s؟</string>
+    <string name="msg_qty_updated">تم تحديث الكمية المتاحة</string>
+    <string name="msg_request_approved">تمت الموافقة على طلب %1$s</string>
+    <string name="msg_request_edited">تم تعديل طلب %1$s</string>
+    <string name="msg_request_rejected">تم رفض طلب %1$s</string>
+    <string name="err_not_enough_qty">الكمية المتاحة (%1$s) لا تكفي لهذا الطلب</string>
+
+    <!-- بيانات تجريبية ثابتة -->
+    <string name="demo_bakery_owner_full">رامي الحلبي</string>
+    <string name="demo_bakery_phone">0599 000 789</string>
+    <string name="demo_bakery_email">sanabel@example.com</string>
+    <string name="demo_bakery_address">غزة - حي النصر</string>
+    <string name="perm_bakery_publish">نشر الكمية المتاحة</string>
+    <string name="perm_bakery_requests">الموافقة على الطلبات أو تعديلها أو رفضها</string>
+    <string name="perm_bakery_schedule">تحديد مواعيد التسليم</string>
+    <string name="demo_point_telhawa">نقطة تل الهوا</string>
+    <string name="demo_point_telhawa_address">شارع جامعة الدول العربية</string>
+    <string name="demo_point_daraj">نقطة الدرج</string>
+    <string name="demo_point_daraj_address">شارع اليرموك</string>
+    <string name="demo_point_manager_full">خليل أبو عودة</string>
+    <string name="demo_point_phone">0599 000 456</string>
+    <string name="demo_point_email">rimal@example.com</string>
+    <string name="demo_point_full_address">غزة - الرمال، شارع الوحدة</string>
+    <string name="demo_bakery_name">مخبز السنابل</string>
+    <string name="demo_person_mahmoud">محمود شاهين</string>
+    <string name="demo_person_heba">هبة النجار</string>
+    <string name="demo_citizen_full_name">سارة عبد الرحمن</string>
+    <string name="demo_citizen_phone">0599 000 123</string>
+    <string name="demo_citizen_email">sara@example.com</string>
+    <string name="demo_citizen_area">غزة - حي الرمال</string>
+    <string name="demo_point_rimal">نقطة الرمال</string>
+    <string name="demo_point_nasr">نقطة النصر</string>
+    <string name="demo_point_nasr_address">قرب مفترق النصر</string>
+    <string name="demo_point_shujaiya">نقطة الشجاعية</string>
+    <string name="demo_point_shujaiya_address">شارع بغداد</string>
+    <string name="demo_point_tuffah">نقطة التفاح</string>
+    <string name="demo_point_tuffah_address">شارع يافا</string>
+
+    <!-- عدد الأرغفة: صيغ الجمع العربية (تُختار في UiUtils.loavesText لأن plurals
+         بتتبع لغة الجهاز، ولو الجهاز إنجليزي بتطلع الصيغة غلط) -->
+    <string name="loaves_zero">لا أرغفة</string>
+    <string name="loaves_one">رغيف واحد</string>
+    <string name="loaves_two">رغيفان</string>
+    <string name="loaves_few">%1$d أرغفة</string>
+    <string name="loaves_many">%1$d رغيفاً</string>
+    <string name="loaves_other">%1$d رغيف</string>
+
+    <!-- شاشات القوائم -->
+    <string name="btn_back">تراجع</string>
+    <string name="time_am">%1$s صباحاً</string>
+    <string name="time_pm">%1$s مساءً</string>
+    <string name="date_today">اليوم %1$s</string>
+    <string name="record_meta_2">%1$s • %2$s</string>
+    <string name="record_meta_3">%1$s\u200F • %2$s • %3$s</string>
+    <string name="delivery_at">التسليم %1$s</string>
+    <string name="status_approved">تمت الموافقة</string>
+    <string name="status_delivered">تم التسليم</string>
+    <string name="status_rejected">مرفوض</string>
+    <string name="status_cancelled">ملغي</string>
+    <string name="msg_no_match">لا توجد نتائج مطابقة</string>
+
+    <string name="bookings_subtitle">كل حجوزاتك وحالة استلامها</string>
+    <string name="msg_no_bookings">لا توجد حجوزات بعد</string>
+    <string name="btn_cancel_booking">إلغاء الحجز</string>
+    <string name="dialog_cancel_booking_message">هل تريد إلغاء الحجز %1$s؟</string>
+    <string name="msg_booking_cancelled">تم إلغاء الحجز</string>
+    <string name="booking_none">لا يوجد حجز</string>
+    <string name="booking_none_hint">احجز حصتك من نقاط التوزيع</string>
+    <string name="dialog_book_new_message">هل تريد حجز حصتك اليوم من %1$s؟</string>
+    <string name="msg_already_picked_today">استلمت حصتك اليوم</string>
+
+    <string name="supply_subtitle">طلباتك من المخابز وحالتها</string>
+    <string name="msg_no_supplies">لا توجد طلبات توريد بعد</string>
+    <string name="dialog_choose_bakery">اختر المخبز</string>
+    <string name="btn_cancel_supply">إلغاء الطلب</string>
+    <string name="dialog_cancel_supply_message">هل تريد إلغاء طلب %1$s؟</string>
+    <string name="msg_supply_cancelled">تم إلغاء الطلب</string>
+    <string name="point_bookings_subtitle">كل الحجوزات في نقطتك</string>
+    <string name="hint_search_booking">ابحث بالاسم أو رقم الحجز</string>
+    <string name="section_waiting_pickup">بانتظار الاستلام</string>
+    <string name="msg_no_waiting">لا توجد حجوزات بانتظار الاستلام</string>
+    <string name="dialog_pickup_person">تأكيد تسليم الحصة (%2$s) إلى %1$s؟</string>
+
+    <string name="orders_subtitle">راجع طلبات نقاط التوزيع</string>
+    <string name="section_closed_requests">طلبات مرفوضة أو ملغية</string>
+    <string name="delivery_subtitle">مواعيد التسليم لنقاط التوزيع</string>
+    <string name="section_delivered">تم تسليمها</string>
+    <string name="msg_no_deliveries">لا توجد طلبات بانتظار التسليم</string>
+    <string name="btn_change_time">تغيير الموعد</string>
+    <string name="msg_time_changed">تم تغيير الموعد</string>
+    <string name="dialog_delivered_title">تأكيد التسليم</string>
+    <string name="dialog_delivered_message">هل تم تسليم %1$s إلى %2$s؟</string>
+    <string name="msg_delivered">تم تسجيل التسليم</string>
+
+    <!-- الحسابات -->
+    <string name="err_login_failed">بيانات الدخول غير صحيحة</string>
+    <string name="err_phone_taken">رقم الهاتف مسجّل لحساب آخر</string>
+    <string name="err_email_taken">البريد مسجّل لحساب آخر</string>
+    <string name="msg_profile_saved">تم حفظ البيانات</string>
+</resources>
