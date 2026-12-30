@@ -1,267 +1,279 @@
 # RAGHEEF: User Stories
 
-Vertex Team. Points are initial suggestions; confirm them with Planning Poker.
+**Team Name:** Vertex Team  
+**Note:** Story points are initial suggestions; confirm them with Planning Poker.
 
-## US-01: Account Registration (إنشاء حساب)
+---
 
-**As a** new user
-**I want** to create an account as a Citizen, Bakery or Distribution Point
-**So that** I can use the features of my role
+## US-01: User Registration (إنشاء حساب)
+
+**As a** new user  
+**I want to** create an account as a Citizen or a Seller (associated with a bakery or distribution point)  
+**So that** I can access the application features related to my role.
 
 **Priority:** must-have | **Points:** 5 | **Sprint:** 1 | **Depends on:** TASK-01
 
 ### Acceptance Criteria
-1. **Given** I am on the registration screen, **When** I submit valid details and choose a role, **Then** my account is created; Bakery and Distribution Point accounts stay pending until activated.
-2. **Given** a phone number is already registered, **When** I try to register with it, **Then** I see an error and no second account is created.
-3. **Given** required fields are missing or invalid, **When** I submit, **Then** each invalid field shows a clear message.
+1. **Given** I am on the registration screen, **When** I enter valid details and select the Citizen role (including my family size), **Then** my account is created successfully.
+2. **Given** I am on the registration screen, **When** I select the Seller role and link my account to a bakery or distribution point, **Then** my account is created with Seller permissions.
+3. **Given** required fields are missing or invalid, **When** I submit the form, **Then** each invalid field displays a clear error message and no account is created.
+4. **Given** an email or phone number is already registered, **When** I try to register with it, **Then** I see an error message preventing duplicate accounts.
+
+---
 
 ## US-02: Login and Logout (تسجيل الدخول والخروج)
 
-**As a** registered user
-**I want** to log in and out securely
-**So that** only I can access my account
+**As a** registered user  
+**I want to** log in and log out securely  
+**So that** only I can access my personal account and protected screens.
 
 **Priority:** must-have | **Points:** 3 | **Sprint:** 1 | **Depends on:** US-01
 
 ### Acceptance Criteria
-1. **Given** I have an active account, **When** I enter correct credentials, **Then** my home screen opens.
-2. **Given** I enter wrong credentials, **When** I press Login, **Then** I see a general error that does not reveal which field is wrong.
-3. **Given** I am logged in, **When** I press Logout, **Then** my session ends and protected screens are blocked.
+1. **Given** I have a registered account, **When** I enter correct credentials, **Then** I am authenticated and redirected to my role's home screen.
+2. **Given** I enter wrong credentials, **When** I tap Login, **Then** I see a general error message that does not reveal which field is incorrect.
+3. **Given** I am logged in, **When** I tap Logout, **Then** my session ends and protected screens cannot be accessed without logging in again.
 
-## US-03: Role-Based Access (الصلاحيات حسب الدور)
+---
 
-**As a** registered user
-**I want** to see only the screens and actions of my role
-**So that** nobody can act outside their permissions
+## US-03: Role-Based Access Control (الصلاحيات حسب الدور)
+
+**As a** registered user  
+**I want to** see only the screens and actions permitted for my role  
+**So that** citizens and sellers cannot access unauthorized data or operations.
 
 **Priority:** must-have | **Points:** 3 | **Sprint:** 1 | **Depends on:** US-02
 
 ### Acceptance Criteria
-1. **Given** I am logged in, **When** my home screen loads, **Then** only my role's menu is shown.
-2. **Given** I am a Citizen, **When** I call a Bakery or Distribution Point action, **Then** the request is refused.
-3. **Given** my Bakery or Point account is pending, **When** I log in, **Then** I see that it awaits activation.
+1. **Given** I am logged in as a Citizen, **When** my home screen loads, **Then** I only see citizen features and can only view my own reservations.
+2. **Given** I am logged in as a Seller, **When** I view reservations, **Then** I can only access reservations belonging to my authorized bakery or distribution point.
+3. **Given** a Citizen attempts to perform a Seller action (or access another citizen's reservation), **When** the request is sent, **Then** it is rejected by security rules.
 
-## US-04: Publish Bakery Supply (نشر كمية المخبز)
+---
 
-**As a** Bakery manager
-**I want** to publish how much bread I can supply on a date
-**So that** distribution points can request from real capacity
+## US-04: Citizen Profile & Family Size (ملف المواطن وعدد أفراد الأسرة)
+
+**As a** Citizen  
+**I want to** view my registered profile and family size  
+**So that** the system calculates my accurate daily bread quota.
+
+**Priority:** must-have | **Points:** 2 | **Sprint:** 2 | **Depends on:** US-03
+
+### Acceptance Criteria
+1. **Given** I am logged in as a Citizen, **When** I open my profile, **Then** I see my name, contact info, registered family size, and permitted daily quota (1 bundle for 1–5 members, 2 bundles for >5 members).
+2. **Given** I try to manually change my family size without verification, **When** I attempt to save, **Then** the change is restricted to protect quota fairness.
+
+---
+
+## US-05: Seller Location Profile & Crowd Status (إدارة بيانات الموقع وحالة الازدحام)
+
+**As a** Seller  
+**I want to** manage my bakery or distribution point details and update the crowd status  
+**So that** citizens have accurate location and crowding information before visiting.
 
 **Priority:** must-have | **Points:** 3 | **Sprint:** 2 | **Depends on:** US-03
 
 ### Acceptance Criteria
-1. **Given** I am logged in as a bakery, **When** I enter a date and a positive quantity, **Then** the supply is shown to distribution points.
-2. **Given** I enter zero or a negative number, **When** I save, **Then** I see a validation error.
-3. **Given** part of a supply is already approved, **When** I lower it below the approved total, **Then** the change is refused.
+1. **Given** I am logged in as a Seller, **When** I update my location name, address, or image, **Then** the updated details are saved and displayed to citizens.
+2. **Given** I am managing my location, **When** I set the crowd status to Low, Medium, or High, **Then** citizens see the updated crowd status separately from stock status.
 
-## US-05: Send Supply Request (إرسال طلب توريد)
+---
 
-**As a** Distribution Point coordinator
-**I want** to request a bread quantity from a bakery
-**So that** my point receives enough supply
+## US-06: Record Allocations & Received Quantities (تسجيل التخصيصات والكميات المستلمة)
 
-**Priority:** must-have | **Points:** 5 | **Sprint:** 2 | **Depends on:** US-04
+**As a** Seller  
+**I want to** record approved bread allocations and confirm the quantities actually received at my location  
+**So that** my available stock reflects real bread supply.
 
-### Acceptance Criteria
-1. **Given** a bakery has available supply, **When** I send a request for a quantity within it, **Then** the request is saved as Pending.
-2. **Given** I request more than is available, **When** I send, **Then** the request is refused and the available quantity is shown.
-3. **Given** I have sent requests, **When** I open my list, **Then** I see each status and approved quantity.
-
-## US-06: Review Supply Request (قبول أو تعديل أو رفض الطلب)
-
-**As a** Bakery manager
-**I want** to approve, adjust or reject supply requests
-**So that** I commit only to what I can produce
-
-**Priority:** must-have | **Points:** 5 | **Sprint:** 2 | **Depends on:** US-05
+**Priority:** must-have | **Points:** 5 | **Sprint:** 3 | **Depends on:** US-05
 
 ### Acceptance Criteria
-1. **Given** a request is Pending, **When** I approve it, **Then** it becomes Approved and my available supply decreases.
-2. **Given** I can supply only part of it, **When** I change the quantity and approve, **Then** the point sees the adjusted quantity.
-3. **Given** I cannot supply it, **When** I reject it, **Then** it becomes Rejected and my supply is unchanged.
+1. **Given** I am logged in as a Seller, **When** I record an approved allocation and actual received quantity (positive numbers), **Then** both values are saved and available stock updates accordingly.
+2. **Given** I enter zero or a negative number, **When** I save, **Then** the system rejects it with a clear validation error.
+3. **Given** stock is already reserved, **When** I view my stock dashboard, **Then** I see allocated, received, reserved, available, and delivered quantities separately.
 
-## US-07: Open Reservations (فتح الحجز بسقف محدد)
+---
 
-**As a** Distribution Point coordinator
-**I want** to open reservations with a total cap and a per-citizen limit
-**So that** bookings never exceed confirmed bread
+## US-07: Browse Bread Availability & Locations (عرض المواقع والكميات المتاحة)
+
+**As a** Citizen  
+**I want to** browse participating bakeries and distribution points and check their available bread  
+**So that** I can choose a suitable location before travelling.
 
 **Priority:** must-have | **Points:** 3 | **Sprint:** 3 | **Depends on:** US-06
 
 ### Acceptance Criteria
-1. **Given** I have an approved quantity, **When** I set a cap within it, **Then** reservations open for citizens.
-2. **Given** I enter a cap above the approved quantity, **When** I save, **Then** it is refused.
-3. **Given** reservations are open, **When** I close them, **Then** no new reservations are accepted.
+1. **Given** locations have recorded stock, **When** I open the locations list, **Then** I see each location's name, address, available quantity, stock status (Available / Limited Quantity / Sold Out), crowd status (Low / Medium / High), and latest update time.
+2. **Given** a location has zero available bundles, **When** I view it, **Then** its status is clearly marked Sold Out and new reservations are disabled.
+3. **Given** there is no internet connection, **When** I open the list, **Then** I see locally cached data along with the latest update time.
 
-## US-08: Browse Distribution Points (عرض نقاط التوزيع)
+---
 
-**As a** Citizen
-**I want** to see distribution points and their remaining bread
-**So that** I know where I can reserve
+## US-08: Family-Based Daily Reservation (حجز الحصة اليومية حسب عدد أفراد الأسرة)
 
-**Priority:** must-have | **Points:** 3 | **Sprint:** 3 | **Depends on:** US-07
+**As a** Citizen  
+**I want to** reserve my family's daily bread quota from one selected location  
+**So that** I can secure my bread online without waiting in long queues.
 
-### Acceptance Criteria
-1. **Given** points have open reservations, **When** I open the list, **Then** I see name, area and remaining loaves.
-2. **Given** a point has zero remaining, **When** I view it, **Then** it is marked Sold Out.
-3. **Given** there is no connection, **When** I open the list, **Then** I see a clear message and a retry button.
-
-## US-09: Reserve Bread (حجز الخبز)
-
-**As a** Citizen
-**I want** to reserve a bread quantity online
-**So that** I do not have to wait in a queue to book
-
-**Priority:** must-have | **Points:** 5 | **Sprint:** 3 | **Depends on:** US-08
+**Priority:** must-have | **Points:** 5 | **Sprint:** 4 | **Depends on:** US-04, US-07
 
 ### Acceptance Criteria
-1. **Given** enough bread remains, **When** I reserve within my limit, **Then** the reservation is confirmed and the remaining quantity decreases.
-2. **Given** I already have an active reservation in this round, **When** I try again, **Then** it is refused.
-3. **Given** I request more than my limit, **When** I confirm, **Then** I see the allowed maximum.
+1. **Given** my family has 1–5 members and has not reserved today, **When** I reserve at a location with available stock, **Then** I can reserve 1 bundle and my status updates to CONFIRMED.
+2. **Given** my family has more than 5 members and has not reserved today, **When** I reserve at a location with available stock, **Then** I can reserve up to 2 bundles daily.
+3. **Given** my family has already completed its daily quota, **When** I try to reserve again on the same day (even at another location), **Then** the reservation is rejected automatically.
+4. **Given** I am offline, **When** I try to create a new reservation, **Then** the action is disabled because cloud validation is required.
 
-## US-10: Prevent Overbooking (منع تجاوز الكمية)
+---
 
-**As a** Distribution Point coordinator
-**I want** bookings to stop automatically when stock runs out
-**So that** no citizen is promised bread that does not exist
+## US-09: Atomic Stock Deduction & Overbooking Prevention (خصم المخزون ومنع تجاوز الكمية)
 
-**Priority:** must-have | **Points:** 3 | **Sprint:** 3 | **Depends on:** US-09
+**As a** Seller  
+**I want** available stock to decrease atomically with each confirmed reservation and stop when stock runs out  
+**So that** bookings never exceed the actual available bread.
 
-### Acceptance Criteria
-1. **Given** two citizens request the last loaves together, **When** both confirm, **Then** only one succeeds.
-2. **Given** remaining quantity is zero, **When** a citizen tries to reserve, **Then** the booking is refused.
-3. **Given** a request exceeds the remaining quantity, **When** it is sent, **Then** nothing is deducted and the remaining quantity is shown.
-
-## US-11: Unique Reservation Code (رمز حجز فريد)
-
-**As a** Citizen
-**I want** a unique code for my confirmed reservation
-**So that** I can prove my booking at pickup
-
-**Priority:** must-have | **Points:** 2 | **Sprint:** 4 | **Depends on:** US-09
+**Priority:** must-have | **Points:** 5 | **Sprint:** 4 | **Depends on:** US-08
 
 ### Acceptance Criteria
-1. **Given** my reservation is confirmed, **When** the confirmation screen opens, **Then** I see a unique code.
-2. **Given** many reservations exist, **When** a new code is generated, **Then** it does not match any other code.
-3. **Given** a reservation failed, **When** I check my list, **Then** no code was issued.
+1. **Given** two citizens try to reserve the last available bundle simultaneously, **When** both confirm, **Then** only one reservation succeeds via atomic server transaction and the other is refused.
+2. **Given** a reservation is confirmed for 2 bundles out of 100 available, **When** the transaction completes, **Then** the remaining stock immediately updates to 98.
+3. **Given** remaining stock is zero, **When** a citizen tries to reserve, **Then** the booking is refused and nothing is deducted.
 
-## US-12: Confirm Pickup (تأكيد الاستلام)
+---
 
-**As a** Distribution Point coordinator
-**I want** to verify a code and mark it as redeemed
-**So that** bread cannot be collected twice
+## US-10: Unique Reservation Code Generation (توليد رمز حجز فريد)
 
-**Priority:** must-have | **Points:** 5 | **Sprint:** 4 | **Depends on:** US-11
+**As a** Citizen  
+**I want to** receive a unique reservation code immediately after my reservation is confirmed  
+**So that** I can present it to collect my bread.
 
-### Acceptance Criteria
-1. **Given** a valid code for my point, **When** I confirm pickup, **Then** it is marked Redeemed with the time.
-2. **Given** a code was already redeemed, **When** I enter it again, **Then** I see Already Redeemed.
-3. **Given** a code is wrong or belongs to another point, **When** I enter it, **Then** it is rejected.
-
-## US-13: Cancel Reservation (إلغاء الحجز)
-
-**As a** Citizen
-**I want** to cancel a reservation I cannot collect
-**So that** others can use the bread
-
-**Priority:** should-have | **Points:** 3 | **Sprint:** 4 | **Depends on:** US-09
+**Priority:** must-have | **Points:** 2 | **Sprint:** 4 | **Depends on:** US-08
 
 ### Acceptance Criteria
-1. **Given** my reservation is active and the round is open, **When** I cancel, **Then** the quantity returns to the remaining stock.
-2. **Given** it is already redeemed, **When** I try to cancel, **Then** it is refused.
-3. **Given** it is cancelled, **When** its code is used, **Then** the code is rejected.
+1. **Given** my reservation is confirmed, **When** the confirmation screen opens, **Then** a unique code (e.g., `RG-8K42P9`) is generated and displayed.
+2. **Given** a reservation fails validation, **When** I return to my list, **Then** no reservation code is issued.
 
-## US-14: Track Reservation Status (متابعة حالة الحجز)
+---
 
-**As a** Citizen
-**I want** to see my reservation status and saved code
-**So that** I can show it even with a weak connection
+## US-11: View Active Reservations Dashboard (لوحة الحجوزات النشطة للبائع)
 
-**Priority:** should-have | **Points:** 3 | **Sprint:** 4 | **Depends on:** US-11
+**As a** Seller  
+**I want to** view active reservations for my location  
+**So that** I can organize daily bread handovers.
 
-### Acceptance Criteria
-1. **Given** I have reservations, **When** I open My Reservations, **Then** I see Active, Redeemed or Cancelled.
-2. **Given** the code was loaded before, **When** I am offline, **Then** I can still see it.
-3. **Given** I am offline, **When** the status is shown, **Then** the last update time is shown.
-
-## US-15: Delivery Schedule (موعد التسليم)
-
-**As a** Bakery manager
-**I want** to set the delivery time of an approved request
-**So that** the point can plan the pickup time
-
-**Priority:** should-have | **Points:** 3 | **Sprint:** 5 | **Depends on:** US-06
+**Priority:** should-have | **Points:** 3 | **Sprint:** 4 | **Depends on:** US-10
 
 ### Acceptance Criteria
-1. **Given** a request is approved, **When** I set a future time, **Then** the point sees it.
-2. **Given** I enter a past time, **When** I save, **Then** it is refused.
-3. **Given** the schedule changes, **When** the point opens the request, **Then** the new time is shown.
+1. **Given** citizens have confirmed reservations at my location, **When** I open my active reservations list, **Then** I see each reservation code, citizen verification info, reserved quantity, date, and status.
+2. **Given** a reservation is cancelled or delivered, **When** I refresh the active list, **Then** it is removed from the active list while remaining in historical records.
 
-## US-16: Confirm Batch Receipt (تأكيد استلام الدفعة)
+---
 
-**As a** Distribution Point coordinator
-**I want** to record the quantity that actually arrived
-**So that** shortages are visible and bookings stay accurate
+## US-12: Cancel Reservation (إلغاء الحجز قبل الموعد النهائي)
 
-**Priority:** should-have | **Points:** 3 | **Sprint:** 5 | **Depends on:** US-06, US-07
+**As a** Citizen  
+**I want to** cancel my confirmed reservation before the collection deadline  
+**So that** the uncollected bread returns to available stock for others.
 
-### Acceptance Criteria
-1. **Given** a batch is expected, **When** I enter the received quantity, **Then** it is saved next to the approved quantity.
-2. **Given** less arrived than was reserved, **When** I save, **Then** new bookings stop and the shortage is shown.
-3. **Given** receipt is already confirmed, **When** I try to confirm again, **Then** it is refused.
-
-## US-17: Notifications (الإشعارات)
-
-**As a** Citizen
-**I want** to receive alerts about my booking and schedule changes
-**So that** I do not miss my pickup
-
-**Priority:** nice-to-have | **Points:** 5 | **Sprint:** 6 | **Depends on:** US-11, US-15
+**Priority:** must-have | **Points:** 3 | **Sprint:** 5 | **Depends on:** US-08
 
 ### Acceptance Criteria
-1. **Given** I reserve successfully, **When** the booking is saved, **Then** I receive a confirmation.
-2. **Given** the pickup time changes, **When** it is saved, **Then** affected citizens are notified.
+1. **Given** my reservation is CONFIRMED and the collection deadline has not passed, **When** I cancel it, **Then** its status changes to CANCELLED, the quantity returns to available stock, and it disappears from the seller's active list.
+2. **Given** I cancelled my reservation, **When** I try to make another reservation on the same day, **Then** it is refused because the family's daily quota is not restored after cancellation.
+3. **Given** a reservation is already DELIVERED or EXPIRED, **When** I try to cancel it, **Then** the cancellation is rejected.
 
-## US-18: Reports and Statistics (التقارير والإحصائيات)
+---
 
-**As a** Distribution Point coordinator
-**I want** a daily summary of supply, reservations and pickups
-**So that** I can follow distribution performance
+## US-13: Verify Code & Confirm Handover (التحقق من الرمز وتأكيد التسليم)
 
-**Priority:** nice-to-have | **Points:** 5 | **Sprint:** 6 | **Depends on:** US-12
+**As a** Seller  
+**I want to** verify a citizen's unique reservation code and confirm bread collection  
+**So that** each reservation is collected only once by the authorized holder.
 
-### Acceptance Criteria
-1. **Given** there is data for a date, **When** I open the report, **Then** I see received, reserved and redeemed totals.
-2. **Given** there is no data, **When** I open it, **Then** I see an empty-state message.
-
-## US-19: Distribution Points Map (خريطة نقاط التوزيع)
-
-**As a** Citizen
-**I want** to see nearby points on a map
-**So that** I can choose a convenient one
-
-**Priority:** nice-to-have | **Points:** 8 | **Sprint:** 6 | **Depends on:** US-08
+**Priority:** must-have | **Points:** 5 | **Sprint:** 5 | **Depends on:** US-10, US-11
 
 ### Acceptance Criteria
-1. **Given** points have saved locations, **When** I open the map, **Then** they appear as markers.
-2. **Given** location permission is denied, **When** I open the map, **Then** I can still browse the list.
+1. **Given** a valid CONFIRMED code belonging to my location, **When** I confirm handover, **Then** the status changes to DELIVERED and delivered stock increases.
+2. **Given** a code is already DELIVERED, **When** I enter it again, **Then** the system rejects it to prevent duplicate collection.
+3. **Given** a code is CANCELLED, EXPIRED, invalid, or belongs to another location, **When** I enter it, **Then** collection is rejected.
+4. **Given** I am offline, **When** I try to confirm handover, **Then** the action is disabled because cloud validation is required.
 
-## US-20: Export Distribution Log (تصدير سجل التوزيع)
+---
 
-**As a** Distribution Point coordinator
-**I want** to export the daily distribution log
-**So that** I can keep an external record
+## US-14: Track Reservation Status & Offline Viewing (متابعة حالة الحجز والعرض بدون إنترنت)
 
-**Priority:** nice-to-have | **Points:** 3 | **Sprint:** 6 | **Depends on:** US-12
+**As a** Citizen  
+**I want to** view my reservation history, status, and saved code even when offline  
+**So that** I can track my reservations and show my code despite weak connectivity.
+
+**Priority:** should-have | **Points:** 3 | **Sprint:** 5 | **Depends on:** US-10, US-12, US-13
 
 ### Acceptance Criteria
-1. **Given** there are pickups for a date, **When** I export, **Then** a CSV file is produced.
-2. **Given** I am not authorised for that point, **When** I try to export, **Then** it is refused.
+1. **Given** I have reservations, **When** I open My Reservations, **Then** I see each reservation's status (`CONFIRMED`, `CANCELLED`, `EXPIRED`, or `DELIVERED`) and code.
+2. **Given** my reservation was loaded previously, **When** I am offline, **Then** I can still view the cached reservation code and its last update time.
+
+---
+
+## US-15: Reservation Expiration Handling (معالجة انتهاء صلاحية الحجز)
+
+**As a** Seller  
+**I want** reservations whose collection deadline has passed to be marked EXPIRED  
+**So that** expired codes cannot be used to collect bread later.
+
+**Priority:** should-have | **Points:** 3 | **Sprint:** 5 | **Depends on:** US-13
+
+### Acceptance Criteria
+1. **Given** a CONFIRMED reservation passes its collection deadline without handover, **When** the deadline expires, **Then** its status updates to EXPIRED.
+2. **Given** a reservation is EXPIRED, **When** a seller enters its code, **Then** collection is refused.
+
+---
+
+## US-16: Push Notifications (الإشعارات)
+
+**As a** user (Citizen or Seller)  
+**I want to** receive notifications about important reservation updates and cancellations  
+**So that** I stay informed promptly without manually checking the app.
+
+**Priority:** nice-to-have | **Points:** 5 | **Sprint:** 6 | **Depends on:** US-12, US-13
+
+### Acceptance Criteria
+1. **Given** a citizen confirms a reservation, **When** the transaction succeeds, **Then** the citizen receives a confirmation notification.
+2. **Given** a citizen cancels a reservation, **When** the cancellation is saved, **Then** the assigned seller receives a cancellation notification (while Firestore remains updated even if FCM fails).
+
+---
+
+## US-17: Basic Reports & Statistics (التقارير والإحصائيات الأساسية)
+
+**As a** Seller  
+**I want to** view basic reports about my daily bread distribution  
+**So that** I can track allocated, received, reserved, delivered, and remaining quantities.
+
+**Priority:** nice-to-have | **Points:** 5 | **Sprint:** 6 | **Depends on:** US-06, US-13
+
+### Acceptance Criteria
+1. **Given** there is distribution data for a date, **When** I open Reports, **Then** I see totals for allocated, received, reserved, cancelled, delivered, and remaining bundles.
+2. **Given** there is no data for a selected date, **When** I open Reports, **Then** I see a clear empty-state message.
+
+---
+
+## US-18: Interactive Map (الخريطة التفاعلية)
+
+**As a** Citizen  
+**I want to** view participating bakeries and distribution points on an interactive map  
+**So that** I can easily identify nearby locations.
+
+**Priority:** nice-to-have | **Points:** 8 | **Sprint:** 6 | **Depends on:** US-07
+
+### Acceptance Criteria
+1. **Given** locations have saved coordinates, **When** I open the map, **Then** they appear as markers displaying location info and stock status.
+2. **Given** location permission is denied, **When** I open the map, **Then** I can still browse locations in the standard list view.
+
+---
 
 ## Definition of Done
 
 - [ ] All acceptance criteria pass
-- [ ] Unit/API tests written and passing (project coverage at least 70%)
-- [ ] Pull request reviewed by one teammate
-- [ ] Merged into main
+- [ ] Unit / Firebase Emulator tests written and passing (project coverage at least 70%)
+- [ ] Code follows team standards and is properly documented
+- [ ] Pull request reviewed by at least one teammate
+- [ ] Merged into `main` branch
 - [ ] Accepted by the Product Owner
