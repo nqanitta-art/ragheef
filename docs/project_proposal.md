@@ -83,7 +83,7 @@ RAGHEEF follows an Android architecture. The application is developed using Java
 
 Cloud Functions handle important operations such as creating and cancelling reservations, updating stock quantities, and validating bread collection. These operations are processed on the server to prevent duplicate reservations and ensure that bookings do not exceed available stock. Firebase Cloud Messaging is used for notifications, while Cloudinary stores application images.
 
-![RAGHEEF System Architecture](./system-architecture.png)
+![RAGHEEF System Architecture](./system-architecture.jpeg)
 
 ## 8. Project Timeline
 
